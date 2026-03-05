@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Classroom Widgets Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎓 Smart Classroom Widgets</h1>
+
+<div class="container">
+
+  <div class="widget">
+    <h3>⏳ Quiz Timer</h3>
+    <input type="number" id="timeInput" placeholder="Seconds">
+    <button id="startTimer">Start</button>
+    <h2 id="timerDisplay">0</h2>
+  </div>
+
+  <div class="widget">
+    <h3>🗳 Live Poll</h3>
+    <button class="vote" data-option="A">Option A</button>
+    <button class="vote" data-option="B">Option B</button>
+    <p id="pollResult">A: 0 | B: 0</p>
+  </div>
+
+  <div class="widget">
+    <h3>🧠 Flashcards</h3>
+    <div id="flashcard" class="flashcard"></div>
+    <button onclick="flipCard()">Flip</button>
+    <button onclick="nextCard()">Next</button>
+  </div>
+
+  <div class="widget">
+    <h3>📊 Progress</h3>
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+    <button onclick="updateProgress(3,5)">Simulate 3/5</button>
+  </div>
+
+  <div class="widget">
+    <h3>🎨 Mini Drawing Board</h3>
+    <canvas id="board" width="250" height="200"></canvas>
+    <button onclick="clearBoard()">Clear</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
